@@ -1,3 +1,6 @@
 # Uso
-Para añadir una tarea, usa: `miapp add "Comprar leche"`.
-Verifica tus tareas con: `miapp list`.
+- Para añadir una tarea, usa: `AvengerEDU add "Comprar Vibranium"`.
+
+- Verifica tus tareas con: `AvengerEDU list`.
+
+- Elimina tareas con: `AvengerEDU delete 1`.
